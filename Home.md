@@ -1,3 +1,3 @@
 Homepage (TODO)
 
- - [[Nicht-Anforderungen]]
+ - [Nicht-Anforderungen](https://github.com/nijakow/swt2025/wiki/Nicht-Anforderungen)
