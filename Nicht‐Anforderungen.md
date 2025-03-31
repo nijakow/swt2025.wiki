@@ -1,7 +1,1 @@
- - Das System soll sicherstellen, dass exportierte Zettel eindeutige Dateinamen enthalten. 
- - Das System soll sicherstellen, dass der Exportvorgang für den Nutzer verständlich und einfach durchführbar ist. 
- - Das System soll sicherstellen, dass geblacklistete, Read Only, private und interne Zettel vom Exportvorgang ausgeschlossen sind. 
- - Das System soll ein gängiges Ausgabeformat unterstützen. 
- - Das System soll sicherstellen, dass Deadlinks vollständig ignoriert werden. 
- - Das System soll sicherstellen, dass assoziierte Dateien sinnvoll behandelt werden. 
- - Das System soll nahtlos über die Zettelstore UI angesteuert werden.
+Nicht-Anforderungen
