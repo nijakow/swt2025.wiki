@@ -1,9 +1,9 @@
 # Funktionale Anforderungen
 
 1. [#3](https://github.com/nijakow/swt2025/issues/3)
-2. [#9](https://github.com/nijakow/swt2025/issues/9)
-3. [#28](https://github.com/nijakow/swt2025/issues/28)
-4. [#29](https://github.com/nijakow/swt2025/issues/29)
+2. [#28](https://github.com/nijakow/swt2025/issues/28)
+3. [#29](https://github.com/nijakow/swt2025/issues/29)
+4. [#34](https://github.com/nijakow/swt2025/issues/34)
 
 # Nicht-Funktionale Anforderungen
 
