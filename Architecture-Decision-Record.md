@@ -17,7 +17,7 @@ Entwicklung eines Commandline Tool, womit man anhand von Parametern Zettel expor
 **B) Bearbeitung Zettelstore**<br>
 Den Zettelstore so umprogrammieren, dass es direkt möglich ist, Zettel zu exportieren.<br>
 **C) Ergänzender separater Service**<br>
-Entwicklung eines externen Servers worüber man auf die Zettelstore Zettel zugreifen kann, um sie zu exportieren.<br>
+Entwicklung eines externen Servers, worüber man auf die Zettelstore Zettel zugreifen kann, um sie zu exportieren.<br>
 
 
 ## **Bewertung**
