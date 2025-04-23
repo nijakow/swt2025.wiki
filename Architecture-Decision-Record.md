@@ -22,11 +22,11 @@ Entwicklung eines externen Servers, worüber man auf die Zettelstore Zettel zugr
 
 ## **Bewertung**
 **A) Commandline Tool**<br>
-Es ist hier nicht möglich, dass all unsere festgelegten Anforderungen erfüllt werden. 
+Es ist hier nicht möglich, dass all unsere festgelegten Anforderungen erfüllt werden.<br>
 **B) Bearbeitung des Zettelstores**<br>
-Es ist uns nicht erlaubt, den Zettelstore zu verändern.
+Es ist uns nicht erlaubt, den Zettelstore zu verändern.<br>
 **C) Ergänzender separater Service**<br>
-Diese Option ist einfach, anpassungsfähig und machbar.
+Diese Option ist einfach, anpassungsfähig und machbar.<br>
 
 
 ## **Entscheidung**
@@ -39,8 +39,8 @@ Wir haben uns für die **Programmiersprache Go**, da in dieser ein von Herrn Ste
 <br>
 
 ## **Konsequenzen**
-** Zu 1) Entscheidung:**<br>
+**Zu 1) Entscheidung:**<br>
 Wir müssen in der Lage sein, einen funktionsfähigen Webserver zu entwickeln.
 
-** Zu 2) Entscheidung:**<br>
+**Zu 2) Entscheidung:**<br>
 Wir müssen die neue Programmiersprache Go erlernen und beherrschen können. (Positive Konsequenz: Dies ermöglicht die Verwendung des Zettelstore-Clients.)
