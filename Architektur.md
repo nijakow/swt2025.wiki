@@ -1,0 +1,1 @@
+ - [ADR](https://github.com/nijakow/swt2025/wiki/Architecture-Decision-Record)
