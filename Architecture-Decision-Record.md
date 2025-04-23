@@ -41,6 +41,6 @@ Wir haben uns für die **Programmiersprache Go**, da in dieser ein von Herrn Ste
 ## **Konsequenzen**
 ** Zu 1) Entscheidung:**<br>
 Wir müssen in der Lage sein, einen funktionsfähigen Webserver zu entwickeln.
-<br>
+
 ** Zu 2) Entscheidung:**<br>
 Wir müssen die neue Programmiersprache Go erlernen und beherrschen können. (Positive Konsequenz: Dies ermöglicht die Verwendung des Zettelstore-Clients.)
