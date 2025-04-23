@@ -6,10 +6,10 @@ Es ist nicht erlaubt, den Zettelstore an sich zu verändern.
 
 
 ## **Bewertungskriterien**
-Benutzerfreundlichkeit: Der Prozess soll verständlich und einfach durchführbar sein.
-Machbarkeit: Es soll für uns Programmierer:innen möglich sein, es zu programmieren.
-Einfachheit: Es soll simpel aufgebaut und anwendbar sein.
-Anpassungsfähigkeit: Es soll möglich und aufwandsarm sein, sich neuen Anforderungen anzupassen.
+**Benutzerfreundlichkeit:** Der Prozess soll verständlich und einfach durchführbar sein.<br>
+**Machbarkeit:** Es soll für uns Programmierer:innen möglich sein, es zu programmieren.<br>
+**Einfachheit:** Es soll simpel aufgebaut und anwendbar sein.<br>
+**Anpassungsfähigkeit:** Es soll möglich und aufwandsarm sein, sich neuen Anforderungen anzupassen.<br>
 
 ## **Alternativen**
 **A) Commandline Tool**<br>
