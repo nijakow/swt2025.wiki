@@ -33,7 +33,7 @@ Diese Option ist einfach, anpassungsfähig und machbar.<br>
 **1) Entscheidung Variante:**<br>
 Entschieden wurde **Variante C: Ergänzender separater Service**.<br>
 Diese Lösung bietet die besten Erfolgsaussichten hinsichtlich der Machbarkeit, Benutzerfreundlichkeit, Einfachheit und Anpassungsfähigkeit. Zudem ist der Programmierprozess dadurch verständlicher, einfacher durchführbar und besser kontrollierbar.
-<br>
+
 **2) Entscheidung Programmiersprache:**<br>
 Wir haben uns für die **Programmiersprache Go**, da in dieser ein von Herrn Stern bereitgestellter Zettelstore-Client vorhanden ist, den wir verwenden möchten.
 <br>
